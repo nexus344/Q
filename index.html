@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Hub - ศูนย์กลางสคริปต์</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Kanit', sans-serif;
+        }
+
+        body {
+            background: #090e17;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        /*  NAVBAR ด้านบน */
+        .navbar {
+            width: 100%;
+            max-width: 1100px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 24px;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-img {
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #00b4db, #0083b0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4em;
+            box-shadow: 0 4px 12px rgba(0, 180, 219, 0.3);
+        }
+
+        .brand-name {
+            font-size: 1.3em;
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 24px;
+            align-items: center;
+        }
+
+        .nav-link {
+            color: #94a3b8;
+            text-decoration: none;
+            font-size: 0.95em;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #ffffff;
+        }
+
+        .nav-link.active {
+            background: rgba(0, 180, 219, 0.15);
+            color: #00d2ff;
+            padding: 6px 16px;
+            border-radius: 8px;
+            border: 1px solid rgba(0, 210, 255, 0.3);
+            font-weight: 500;
+        }
+
+        /* MAIN HERO SECTION */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin-top: 50px;
+            width: 90%;
+            max-width: 650px;
+            text-align: center;
+        }
+
+        .hero-title {
+            font-size: 2.3em;
+            font-weight: 600;
+            margin-bottom: 30px;
+            color: #ffffff;
+            letter-spacing: 0.5px;
+        }
+
+        /* CARD กล่องคัดลอกสคริปต์ */
+        .script-card {
+            width: 100%;
+            background: rgba(13, 22, 37, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(0, 180, 219, 0.2);
+            border-radius: 20px;
+            padding: 24px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+        }
+
+        /* TAB SELECTOR */
+        .tab-box {
+            display: flex;
+            background: #080d15;
+            padding: 5px;
+            border-radius: 12px;
+            margin-bottom: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .tab-btn {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            background: transparent;
+            color: #64748b;
+            font-size: 0.95em;
+            font-weight: 500;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .tab-btn.active {
+            background: linear-gradient(90deg, #00c6ff, #0072ff);
+            color: #ffffff;
+            box-shadow: 0 4px 15px rgba(0, 114, 255, 0.4);
+        }
+
+        /* CODE DISPLAY BOX */
+        .code-display {
+            background: #04070d;
+            border: 1px solid rgba(0, 180, 219, 0.15);
+            border-radius: 10px;
+            padding: 16px;
+            color: #00d2ff;
+            font-family: monospace;
+            font-size: 0.85em;
+            word-break: break-all;
+            margin-bottom: 18px;
+            text-align: left;
+        }
+
+        /* COPY BUTTON */
+        .btn-copy-main {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 12px;
+            background: linear-gradient(90deg, #00c6ff, #0072ff);
+            color: #ffffff;
+            font-size: 1.05em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s ease;
+            box-shadow: 0 4px 20px rgba(0, 198, 255, 0.3);
+        }
+
+        .btn-copy-main:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+
+        .sub-title {
+            margin-top: 80px;
+            font-size: 1.8em;
+            font-weight: 600;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR HEADER -->
+    <div class="navbar">
+        <div class="logo-area">
+            <div class="logo-img">🚀</div>
+            <div class="brand-name">Nexus Hub</div>
+        </div>
+        <div class="nav-links">
+            <a href="#" class="nav-link">บ้าน</a>
+            <a href="#" class="nav-link active">รับสคริปต์</a>
+            <a href="#" class="nav-link">เกมที่รองรับ</a>
+            <a href="#" class="nav-link">นักพัฒนา</a>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="hero">
+        <h1 class="hero-title">คัดลอกของเราสคริปต์</h1>
+
+        <div class="script-card">
+            <!-- แท็บสลับสคริปต์ -->
+            <div class="tab-box">
+                <button class="tab-btn active" id="tabNormal" onclick="switchTab('normal')">ปกติ</button>
+                <button class="tab-btn" id="tabFarm" onclick="switchTab('farm')">ฟาร์ม</button>
+            </div>
+
+            <!-- ช่องแสดงสคริปต์ -->
+            <div class="code-display" id="codeText">
+                loadstring(game:HttpGet("https://gist.githubusercontent.com/nexus344/5fd7ced71d3d46d98d74eb0eadf433cd/raw/369b2f1d8715098690730f71166626855eb45bb9/gistfile1.txt"))()
+            </div>
+
+            <!-- ปุ่มคัดลอก -->
+            <button class="btn-copy-main" onclick="copyCurrentScript()">บทคัดลอก</button>
+        </div>
+
+        <h2 class="sub-title">ได้รับการสนับสนุนเกมส์</h2>
+    </div>
+
+    <script>
+        // ลิงก์สคริปต์ทั้ง 2 แบบ
+        const scripts = {
+            normal: 'loadstring(game:HttpGet("https://gist.githubusercontent.com/nexus344/5fd7ced71d3d46d98d74eb0eadf433cd/raw/369b2f1d8715098690730f71166626855eb45bb9/gistfile1.txt"))()',
+            farm: 'loadstring(game:HttpGet("https://gist.githubusercontent.com/nexus344/a7545f97fc9aebda2a3d486a91be1627/raw/7cd49660016a76d07bc3537f2d851947494d8c65/18228"))()'
+        };
+
+        let currentType = 'normal';
+
+        function switchTab(type) {
+            currentType = type;
+            document.getElementById('tabNormal').classList.toggle('active', type === 'normal');
+            document.getElementById('tabFarm').classList.toggle('active', type === 'farm');
+            document.getElementById('codeText').innerText = scripts[type];
+        }
+
+        function copyCurrentScript() {
+            navigator.clipboard.writeText(scripts[currentType]);
+            alert("คัดลอกสคริปต์เรียบร้อยแล้ว!");
+        }
+    </script>
+</body>
+</html>
